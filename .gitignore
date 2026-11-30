@@ -9,3 +9,5 @@ __pycache__/
 ml/data/
 *.log
 .DS_Store
+web/public/wasm/
+web/public/models/
